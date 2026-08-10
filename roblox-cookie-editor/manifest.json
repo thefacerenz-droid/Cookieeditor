@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Roblox Cookie Editor",
+  "version": "1.0.0",
+  "description": "View, edit, and copy your .ROBLOSECURITY cookie.",
+  "permissions": [
+    "cookies",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "*://*.roblox.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Roblox Cookie Editor"
+  }
+}
